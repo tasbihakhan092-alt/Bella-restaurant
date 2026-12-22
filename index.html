@@ -1,0 +1,2205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bella Vita | Luxury Italian Restaurant in Karachi</title>
+  <meta name="description" content="Discover authentic Italian food, handcrafted pasta, gourmet pizza and fine dining at Bella Vita, Karachi. Explore our menu and reserve your table.">
+  <meta name="keywords" content="Italian restaurant Karachi, Italian food Karachi, Italian pasta, Italian pizza, fine dining Karachi">
+  <meta name="author" content="Bella Vita">
+  <meta name="theme-color" content="#211b19">
+
+  <link rel="canonical" href="https://example.com/italian-restaurant-karachi">
+  <meta property="og:title" content="Bella Vita - Italian Fine Dining">
+  <meta property="og:description" content="A taste of Italy, an experience to remember.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <style>
+
+/* =====================================
+   BELLA VITA - LUXURY RESTAURANT CSS
+===================================== */
+
+:root {
+  --wine: #591f2b;
+  --wine-dark: #211719;
+  --gold: #c8a66a;
+  --cream: #f8f3eb;
+  --white: #ffffff;
+  --text: #34302e;
+  --muted: #827b75;
+  --border: #e8dfd3;
+  --heading: "Cormorant Garamond", serif;
+  --body: "Poppins", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  font-family: var(--body);
+  color: var(--text);
+  background: var(--cream);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: min(1180px, 90%);
+  margin: auto;
+}
+
+.section {
+  padding: 100px 0;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--heading);
+  line-height: 1.15;
+}
+
+h2 {
+  font-size: clamp(38px, 5vw, 60px);
+  font-weight: 600;
+}
+
+h2 span, h1 span {
+  color: var(--gold);
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.section-heading > p:last-child {
+  color: var(--muted);
+  margin-top: 12px;
+}
+
+/* NAVIGATION */
+
+.header {
+  background: var(--wine-dark);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 20px #0002;
+}
+
+.navbar {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  color: var(--cream);
+  font-family: var(--heading);
+  font-size: 29px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+
+.logo span {
+  color: var(--gold);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 23px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: #eee4d8;
+  font-size: 11px;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.cart-button {
+  background: var(--gold);
+  color: var(--wine-dark);
+  border: 0;
+  padding: 10px 15px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  border-radius: 2px;
+}
+
+#cartCount {
+  background: var(--wine);
+  color: white;
+  border-radius: 50%;
+  padding: 2px 7px;
+  margin-left: 4px;
+}
+
+.menu-toggle {
+  display: none;
+  color: white;
+  background: transparent;
+  border: 0;
+  font-size: 25px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 650px;
+  height: 85vh;
+  max-height: 850px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, #1b1110ed, #1b111087, #1b111033),
+    url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2000&q=90")
+    center/cover no-repeat;
+  color: white;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, #160e0e70, transparent 45%);
+}
+
+.hero-content {
+  position: relative;
+  width: min(850px, 85%);
+  margin-left: max(7%, calc((100% - 1180px)/2));
+  animation: heroAppear 1.2s ease;
+}
+
+.hero h1 {
+  font-size: clamp(48px, 7vw, 86px);
+  line-height: 1.05;
+  margin-bottom: 25px;
+}
+
+.hero-description {
+  max-width: 570px;
+  color: #eee3d8;
+  font-size: 14px;
+  margin-bottom: 32px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  border: 1px solid transparent;
+  padding: 14px 27px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: .3s;
+  cursor: pointer;
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--wine-dark);
+}
+
+.btn-gold:hover {
+  background: #e4c68e;
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  border-color: var(--gold);
+  color: white;
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background: var(--gold);
+  color: var(--wine-dark);
+}
+
+.hero-bottom {
+  position: absolute;
+  bottom: 25px;
+  right: 6%;
+  color: #e7d4b4;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+/* ABOUT */
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 75px;
+}
+
+.about-image {
+  position: relative;
+}
+
+.about-image img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+}
+
+.image-label {
+  position: absolute;
+  bottom: -18px;
+  right: -15px;
+  background: var(--wine);
+  color: var(--gold);
+  padding: 20px 30px;
+  font-family: var(--heading);
+  letter-spacing: 3px;
+}
+
+.about-text h2 {
+  margin-bottom: 25px;
+}
+
+.about-text p:not(.eyebrow) {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 17px;
+}
+
+.text-link {
+  display: inline-block;
+  color: var(--wine);
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: 20px;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 6px;
+}
+
+/* FEATURES */
+
+.features {
+  background: var(--wine-dark);
+  padding: 55px 0;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  text-align: center;
+}
+
+.feature-grid span {
+  font-size: 30px;
+  color: var(--gold);
+}
+
+.feature-grid h3 {
+  color: white;
+  font-size: 23px;
+  margin: 10px 0;
+}
+
+.feature-grid p {
+  color: #bfb0a9;
+  font-size: 11px;
+}
+
+/* MENU */
+
+.menu-section {
+  background: #f4eee5;
+}
+
+.menu-search {
+  max-width: 500px;
+  margin: 0 auto 25px;
+}
+
+.menu-search input {
+  width: 100%;
+  padding: 15px 20px;
+  border: 1px solid var(--border);
+  background: white;
+  outline: none;
+  font-size: 12px;
+}
+
+.menu-search input:focus {
+  border-color: var(--gold);
+}
+
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+.filter-btn {
+  padding: 10px 20px;
+  background: white;
+  color: var(--wine);
+  border: 1px solid var(--border);
+  font-size: 11px;
+  transition: .3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--wine);
+  color: white;
+  border-color: var(--wine);
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.menu-card {
+  background: white;
+  overflow: hidden;
+  box-shadow: 0 5px 25px #321b1210;
+  transition: .35s;
+}
+
+.menu-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px #321b1220;
+}
+
+.menu-image {
+  position: relative;
+  height: 205px;
+  overflow: hidden;
+}
+
+.menu-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .5s;
+}
+
+.menu-card:hover .menu-image img {
+  transform: scale(1.08);
+}
+
+.category-label {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--wine);
+  color: white;
+  padding: 5px 10px;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.menu-card-content {
+  padding: 20px;
+}
+
+.menu-card-content h3 {
+  font-size: 23px;
+  margin-bottom: 8px;
+  color: var(--wine-dark);
+}
+
+.menu-card-content p {
+  font-size: 11px;
+  color: var(--muted);
+  min-height: 55px;
+}
+
+.menu-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--border);
+  padding-top: 15px;
+  margin-top: 15px;
+}
+
+.menu-card-bottom strong {
+  color: var(--wine);
+  font-size: 13px;
+}
+
+.add-button {
+  width: 35px;
+  height: 35px;
+  background: var(--gold);
+  color: var(--wine-dark);
+  border: 0;
+  font-size: 23px;
+  transition: .3s;
+}
+
+.add-button:hover {
+  background: var(--wine);
+  color: white;
+}
+
+.no-results {
+  text-align: center;
+  padding: 30px;
+  color: var(--wine);
+}
+
+/* SPECIAL */
+
+.special-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: var(--wine-dark);
+  color: white;
+  min-height: 470px;
+}
+
+.special-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 470px;
+  object-fit: cover;
+}
+
+.special-content {
+  padding: 75px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.special-content h2 {
+  margin-bottom: 20px;
+}
+
+.special-content p:not(.eyebrow) {
+  color: #cfc3bb;
+  font-size: 13px;
+  margin-bottom: 25px;
+  max-width: 420px;
+}
+
+/* WHY CHOOSE US */
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.why-card {
+  background: white;
+  padding: 40px 25px;
+  text-align: center;
+  border-bottom: 3px solid transparent;
+  transition: .3s;
+}
+
+.why-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-5px);
+}
+
+.why-icon {
+  font-size: 36px;
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+.why-card h3 {
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.why-card p {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* GALLERY */
+
+.gallery-section {
+  background: #eee6dc;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  cursor: zoom-in;
+  transition: .4s;
+}
+
+.gallery-grid img:hover {
+  filter: brightness(.8);
+  transform: scale(.98);
+}
+
+/* CHEF */
+
+.chef-section {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  align-items: center;
+  gap: 75px;
+}
+
+.chef-photo img {
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+}
+
+.chef-info p:not(.eyebrow) {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 20px;
+}
+
+/* RESERVATION */
+
+.reservation-section {
+  background: var(--wine-dark);
+  color: white;
+}
+
+.reservation-wrapper {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  align-items: center;
+  gap: 75px;
+}
+
+.reservation-wrapper > div > p:not(.eyebrow) {
+  color: #cfc3bb;
+  margin-top: 20px;
+  font-size: 13px;
+}
+
+.reservation-form,
+.contact-form {
+  background: white;
+  color: var(--text);
+  padding: 35px;
+}
+
+.reservation-form label,
+.contact-form label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  margin-bottom: 7px;
+  margin-top: 15px;
+}
+
+.reservation-form input,
+.reservation-form select,
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  background: #faf8f5;
+  border: 1px solid var(--border);
+  outline: none;
+  font-size: 11px;
+  border-radius: 0;
+}
+
+.reservation-form input:focus,
+.reservation-form select:focus,
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--gold);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.full-btn {
+  width: 100%;
+  margin-top: 25px;
+}
+
+.form-message {
+  color: var(--wine);
+  font-size: 11px;
+  margin-top: 12px;
+  overflow-wrap: anywhere;
+}
+
+/* TESTIMONIAL */
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.testimonial-card {
+  background: white;
+  padding: 30px;
+  border: 1px solid var(--border);
+}
+
+.stars {
+  color: var(--gold);
+  letter-spacing: 3px;
+}
+
+.testimonial-card p {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 20px 0;
+}
+
+.testimonial-card h4 {
+  color: var(--wine);
+  font-size: 20px;
+}
+
+/* FAQ */
+
+.faq-section {
+  background: #eee6dc;
+}
+
+.faq-container {
+  max-width: 850px;
+}
+
+.faq-item {
+  background: white;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+}
+
+.faq-question {
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border: 0;
+  text-align: left;
+  color: var(--wine-dark);
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.faq-question span {
+  font-size: 22px;
+  color: var(--gold);
+}
+
+.faq-answer {
+  display: none;
+  padding: 0 20px 20px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.faq-item.open .faq-answer {
+  display: block;
+}
+
+/* CONTACT */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: start;
+}
+
+.contact-info {
+  background: var(--wine-dark);
+  color: white;
+  padding: 45px 35px;
+  min-height: 300px;
+}
+
+.contact-info h3 {
+  font-size: 30px;
+  color: var(--gold);
+  margin-bottom: 25px;
+}
+
+.contact-info p {
+  font-size: 12px;
+  color: #ddd0c5;
+  margin-bottom: 15px;
+}
+
+.contact-info .text-link {
+  color: var(--gold);
+}
+
+.contact-form {
+  border: 1px solid var(--border);
+}
+
+/* NEWSLETTER */
+
+.newsletter {
+  background: var(--wine);
+  padding: 55px 0;
+  color: white;
+}
+
+.newsletter-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.newsletter-content p:not(.eyebrow) {
+  color: #dfd0c9;
+  font-size: 11px;
+}
+
+.newsletter-content form {
+  display: flex;
+  max-width: 460px;
+  width: 100%;
+}
+
+.newsletter-content input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: 0;
+  outline: none;
+  font-size: 11px;
+}
+
+/* FOOTER */
+
+.footer {
+  background: #1b1315;
+  color: white;
+  padding: 65px 0 0;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 35px;
+  padding-bottom: 50px;
+}
+
+.footer-grid h3 {
+  color: var(--gold);
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.footer-grid p,
+.footer-grid a:not(.logo) {
+  color: #c4b7ae;
+  font-size: 11px;
+}
+
+.footer-grid a:not(.logo) {
+  display: block;
+  margin-bottom: 12px;
+}
+
+.footer-grid a:hover {
+  color: var(--gold);
+}
+
+.footer-logo {
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.copyright {
+  border-top: 1px solid #ffffff20;
+  text-align: center;
+  padding: 20px;
+  color: #a99a91;
+  font-size: 10px;
+}
+
+/* CART DRAWER */
+
+.cart-backdrop {
+  position: fixed;
+  inset: 0;
+  background: #0009;
+  z-index: 2000;
+  opacity: 0;
+  visibility: hidden;
+  transition: .3s;
+}
+
+.cart-backdrop.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.cart-drawer {
+  position: fixed;
+  top: 0;
+  right: -450px;
+  width: min(420px, 100%);
+  height: 100%;
+  background: white;
+  z-index: 2001;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  transition: .4s;
+  overflow-y: auto;
+}
+
+.cart-drawer.open {
+  right: 0;
+}
+
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 20px;
+}
+
+.cart-header h2 {
+  font-size: 32px;
+}
+
+.cart-header button,
+.lightbox button {
+  border: 0;
+  background: none;
+  font-size: 22px;
+  color: var(--wine);
+}
+
+.cart-items {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.empty-cart {
+  text-align: center;
+  color: var(--muted);
+  padding: 35px 5px;
+  font-size: 13px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  border-bottom: 1px solid var(--border);
+  padding: 18px 0;
+}
+
+.cart-item h4 {
+  font-size: 20px;
+}
+
+.cart-item p {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.cart-item > strong {
+  font-size: 12px;
+  color: var(--wine);
+  white-space: nowrap;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.quantity-control button {
+  border: 1px solid var(--border);
+  background: var(--cream);
+  width: 28px;
+  height: 28px;
+}
+
+.cart-summary {
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+}
+
+.cart-summary > p {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.cart-summary .total {
+  font-size: 17px;
+  color: var(--wine);
+}
+
+.coupon-row {
+  display: flex;
+  margin-top: 18px;
+}
+
+.coupon-row input {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--border);
+  outline: none;
+  font-size: 11px;
+}
+
+.coupon-row button {
+  background: var(--wine);
+  color: white;
+  padding: 0 17px;
+  border: 0;
+}
+
+.small-note {
+  color: var(--muted);
+  font-size: 10px;
+  margin-top: 8px;
+}
+
+/* LIGHTBOX */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+  background: #100a0bee;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+.lightbox.active {
+  display: flex;
+}
+
+.lightbox img {
+  max-width: 90%;
+  max-height: 85vh;
+  object-fit: contain;
+}
+
+.lightbox button {
+  position: absolute;
+  top: 25px;
+  right: 30px;
+  color: white;
+}
+
+/* BACK TO TOP */
+
+#backToTop {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  width: 45px;
+  height: 45px;
+  background: var(--gold);
+  color: var(--wine-dark);
+  border: none;
+  font-size: 22px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: .3s;
+  z-index: 900;
+}
+
+#backToTop.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* TOAST */
+
+.toast {
+  position: fixed;
+  bottom: 25px;
+  left: 50%;
+  transform: translate(-50%, 20px);
+  background: var(--wine-dark);
+  color: white;
+  padding: 13px 25px;
+  font-size: 12px;
+  opacity: 0;
+  visibility: hidden;
+  transition: .3s;
+  z-index: 4000;
+  text-align: center;
+  width: max-content;
+  max-width: 90%;
+}
+
+.toast.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ANIMATION */
+
+@keyframes heroAppear {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 10px;
+  }
+
+  .menu-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .about,
+  .chef-section {
+    gap: 35px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 760px) {
+  .section {
+    padding: 70px 0;
+  }
+
+  .navbar {
+    min-height: 70px;
+  }
+
+  .menu-toggle {
+    display: block;
+    order: 3;
+  }
+
+  .cart-button {
+    margin-left: auto;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background: var(--wine-dark);
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 10px 5%;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 13px;
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 580px;
+    height: 75vh;
+    background-position: center;
+  }
+
+  .hero-content {
+    margin: auto;
+    width: 88%;
+  }
+
+  .hero h1 {
+    font-size: clamp(43px, 10vw, 65px);
+  }
+
+  .hero-bottom {
+    left: 6%;
+    right: auto;
+    font-size: 8px;
+  }
+
+  .about,
+  .chef-section,
+  .reservation-wrapper,
+  .contact-grid,
+  .special-section {
+    grid-template-columns: 1fr;
+  }
+
+  .about-image img {
+    height: 350px;
+  }
+
+  .about-text {
+    padding-top: 15px;
+  }
+
+  .feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px 15px;
+  }
+
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .menu-image {
+    height: 170px;
+  }
+
+  .menu-card-content {
+    padding: 13px;
+  }
+
+  .menu-card-content h3 {
+    font-size: 20px;
+  }
+
+  .menu-card-content p {
+    font-size: 10px;
+  }
+
+  .menu-card-bottom strong {
+    font-size: 11px;
+  }
+
+  .filter-buttons {
+    gap: 7px;
+  }
+
+  .filter-btn {
+    padding: 9px 12px;
+    font-size: 10px;
+  }
+
+  .special-image img {
+    min-height: 320px;
+    height: 320px;
+  }
+
+  .special-content {
+    padding: 50px 7%;
+  }
+
+  .why-grid,
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-grid img {
+    height: 180px;
+  }
+
+  .chef-photo img {
+    height: 350px;
+  }
+
+  .reservation-wrapper {
+    gap: 35px;
+  }
+
+  .reservation-form,
+  .contact-form {
+    padding: 22px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px 20px;
+  }
+
+  .newsletter-content {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .newsletter-content form {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 390px) {
+  .logo {
+    font-size: 23px;
+  }
+
+  .cart-button {
+    font-size: 10px;
+    padding: 9px;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-image {
+    height: 220px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid img {
+    height: 145px;
+  }
+}
+
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Bella Vita",
+    "description": "Luxury Italian restaurant concept in Karachi.",
+    "servesCuisine": "Italian",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Karachi",
+      "addressCountry": "PK"
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="header">
+  <nav class="navbar container">
+    <a href="#home" class="logo">BELLA <span>VITA.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Our Menu</a></li>
+      <li><a href="#special">Specials</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#reservation">Reservation</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button class="cart-button" id="cartButton">
+      🛒 Cart <span id="cartCount">0</span>
+    </button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="eyebrow">WELCOME TO BELLA VITA</p>
+    <h1>A Taste of Italy,<br><span>An Experience to Remember.</span></h1>
+    <p class="hero-description">
+      Discover authentic Italian flavours, handcrafted pasta,
+      gourmet pizzas and unforgettable dining moments.
+    </p>
+    <div class="hero-buttons">
+      <a href="#menu" class="btn btn-gold">Explore Menu</a>
+      <a href="#reservation" class="btn btn-outline">Reserve Table</a>
+    </div>
+  </div>
+  <div class="hero-bottom">AUTHENTIC ITALIAN DINING · KARACHI</div>
+</section>
+
+<!-- ABOUT -->
+<section class="about section container" id="about">
+  <div class="about-image">
+    <img
+      src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85"
+      alt="Elegant Italian fine dining restaurant interior"
+      loading="lazy">
+    <div class="image-label">EST. BELLA VITA</div>
+  </div>
+
+  <div class="about-text">
+    <p class="eyebrow">OUR STORY</p>
+    <h2>Where Every Meal<br>Becomes a <span>Memory.</span></h2>
+    <p>
+      Bella Vita brings the timeless charm of Italian dining
+      to Karachi. We believe food is more than a meal:
+      it is an experience filled with flavour, passion and love.
+    </p>
+    <p>
+      From handcrafted pasta to gourmet pizza, our restaurant
+      celebrates the beautiful traditions of Italian cuisine.
+    </p>
+    <a href="#menu" class="text-link">Discover Our Menu →</a>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <div class="container feature-grid">
+    <div><span>✦</span><h3>Fresh Ingredients</h3><p>Carefully selected ingredients.</p></div>
+    <div><span>♨</span><h3>Expert Chefs</h3><p>Passion in every preparation.</p></div>
+    <div><span>♡</span><h3>Elegant Dining</h3><p>A welcoming atmosphere.</p></div>
+    <div><span>✧</span><h3>Italian Flavours</h3><p>Inspired by Italian traditions.</p></div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu-section section" id="menu">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">EXPLORE OUR COLLECTION</p>
+      <h2>Our <span>Delicious Menu</span></h2>
+      <p>Discover your favourite Italian flavours.</p>
+    </div>
+
+    <div class="menu-search">
+      <input type="search" id="menuSearch" placeholder="Search your favourite dish..." aria-label="Search dishes">
+    </div>
+
+    <div class="filter-buttons" id="filterButtons">
+      <button class="filter-btn active" data-category="All">All</button>
+      <button class="filter-btn" data-category="Starters">Starters</button>
+      <button class="filter-btn" data-category="Pasta">Pasta</button>
+      <button class="filter-btn" data-category="Pizza">Pizza</button>
+      <button class="filter-btn" data-category="Main Course">Main Course</button>
+      <button class="filter-btn" data-category="Desserts">Desserts</button>
+      <button class="filter-btn" data-category="Drinks">Drinks</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid"></div>
+    <p id="noResults" class="no-results" hidden>No dishes found. Try another search.</p>
+  </div>
+</section>
+
+<!-- SPECIAL -->
+<section class="special-section" id="special">
+  <div class="special-image">
+    <img
+      src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1100&q=85"
+      alt="Italian pasta special dish"
+      loading="lazy">
+  </div>
+  <div class="special-content">
+    <p class="eyebrow">CHEF'S RECOMMENDATION</p>
+    <h2>Experience The<br><span>Perfect Pasta.</span></h2>
+    <p>
+      Freshly prepared pasta with a delicious creamy sauce,
+      herbs and carefully selected ingredients.
+    </p>
+    <a href="#menu" class="btn btn-gold">Explore Dishes</a>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why-section section container">
+  <div class="section-heading">
+    <p class="eyebrow">THE BELLA VITA DIFFERENCE</p>
+    <h2>Why Choose <span>Us?</span></h2>
+  </div>
+
+  <div class="why-grid">
+    <article class="why-card">
+      <div class="why-icon">✦</div>
+      <h3>Quality Ingredients</h3>
+      <p>Food prepared with carefully selected ingredients.</p>
+    </article>
+    <article class="why-card">
+      <div class="why-icon">♨</div>
+      <h3>Italian Inspiration</h3>
+      <p>A menu inspired by traditional Italian flavours.</p>
+    </article>
+    <article class="why-card">
+      <div class="why-icon">♡</div>
+      <h3>Great Hospitality</h3>
+      <p>A comfortable and welcoming dining experience.</p>
+    </article>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section section" id="gallery">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">A VISUAL TASTE</p>
+      <h2>Our Food <span>Gallery</span></h2>
+    </div>
+
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=85" alt="Italian gourmet pizza" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=700&q=85" alt="Italian pasta dish" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=85" alt="Italian chocolate dessert" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1546549032-9571cd6b27df?auto=format&fit=crop&w=700&q=85" alt="Italian dining dish" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=700&q=85" alt="Restaurant dining interior" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=700&q=85" alt="Fresh Italian ingredients" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- CHEF -->
+<section class="chef-section section container">
+  <div class="chef-photo">
+    <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=900&q=85" alt="Professional chef in restaurant kitchen" loading="lazy">
+  </div>
+  <div class="chef-info">
+    <p class="eyebrow">PASSION BEHIND THE PLATE</p>
+    <h2>Made With <span>Passion.</span></h2>
+    <p>
+      Our culinary philosophy is built around creativity,
+      attention to detail and the joy of bringing people together
+      through wonderful food.
+    </p>
+    <a href="#reservation" class="text-link">Join Us For Dinner →</a>
+  </div>
+</section>
+
+<!-- RESERVATION -->
+<section class="reservation-section section" id="reservation">
+  <div class="container reservation-wrapper">
+    <div>
+      <p class="eyebrow">YOUR TABLE AWAITS</p>
+      <h2>Reserve Your<br><span>Special Moment.</span></h2>
+      <p>Plan your next dining experience with Bella Vita.</p>
+    </div>
+
+    <form id="reservationForm" class="reservation-form">
+      <label for="guestName">Full Name</label>
+      <input id="guestName" name="name" type="text" placeholder="Your name" required>
+
+      <label for="guestEmail">Email Address</label>
+      <input id="guestEmail" name="email" type="email" placeholder="Your email" required>
+
+      <label for="guestPhone">Phone Number</label>
+      <input id="guestPhone" name="phone" type="tel" placeholder="Your phone number" required>
+
+      <div class="form-row">
+        <div>
+          <label for="bookingDate">Date</label>
+          <input id="bookingDate" name="date" type="date" required>
+        </div>
+        <div>
+          <label for="bookingTime">Time</label>
+          <select id="bookingTime" name="time" required>
+            <option value="">Select time</option>
+            <option>12:00 PM</option>
+            <option>02:00 PM</option>
+            <option>04:00 PM</option>
+            <option>06:00 PM</option>
+            <option>08:00 PM</option>
+            <option>10:00 PM</option>
+          </select>
+        </div>
+      </div>
+
+      <label for="guestCount">Number of Guests</label>
+      <select id="guestCount" name="guests" required>
+        <option value="">Select guests</option>
+        <option>1 Guest</option>
+        <option>2 Guests</option>
+        <option>3 Guests</option>
+        <option>4 Guests</option>
+        <option>5 Guests</option>
+        <option>6 Guests</option>
+      </select>
+
+      <button class="btn btn-gold full-btn" type="submit">Request Reservation</button>
+      <p id="reservationMessage" class="form-message" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonial-section section container">
+  <div class="section-heading">
+    <p class="eyebrow">DINING EXPERIENCES</p>
+    <h2>What Makes Us <span>Special?</span></h2>
+    <p>Sample testimonial cards for the website design. Replace with verified customer feedback.</p>
+  </div>
+  <div class="testimonial-grid">
+    <article class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p>"A beautiful Italian-inspired dining atmosphere and a lovely menu."</p>
+      <h4>Sample Guest 01</h4>
+    </article>
+    <article class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p>"The pasta selection and elegant presentation make a wonderful combination."</p>
+      <h4>Sample Guest 02</h4>
+    </article>
+    <article class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p>"A lovely concept for a special dinner with family and friends."</p>
+      <h4>Sample Guest 03</h4>
+    </article>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section section">
+  <div class="container faq-container">
+    <div class="section-heading">
+      <p class="eyebrow">HAVE QUESTIONS?</p>
+      <h2>Frequently Asked <span>Questions</span></h2>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">What type of cuisine do you serve? <span>+</span></button>
+      <div class="faq-answer">We offer Italian-inspired dishes including pasta, pizza, starters, desserts and beverages.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Can I reserve a table online? <span>+</span></button>
+      <div class="faq-answer">Yes, you can submit a reservation request through our website form.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Do you have vegetarian dishes? <span>+</span></button>
+      <div class="faq-answer">Our sample menu includes vegetarian pizza, pasta and starters.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Can I order food online? <span>+</span></button>
+      <div class="faq-answer">You can build a sample cart using our online menu. Live order fulfilment requires a connected backend.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Where are you located? <span>+</span></button>
+      <div class="faq-answer">Bella Vita is a restaurant project concept based in Karachi, Pakistan. The exact address will be added later.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section section container" id="contact">
+  <div class="section-heading">
+    <p class="eyebrow">GET IN TOUCH</p>
+    <h2>Let's Connect <span>Together.</span></h2>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h3>Visit Bella Vita</h3>
+      <p>📍 Karachi, Pakistan</p>
+      <p>✉ hello@example.com (placeholder)</p>
+      <p>☎ +92 300 0000000 (placeholder)</p>
+      <p>Opening hours: To be confirmed.</p>
+      <a class="text-link" href="https://www.google.com/maps/search/?api=1&query=Karachi+Pakistan" target="_blank" rel="noopener">Explore Karachi Map →</a>
+    </div>
+
+    <form id="contactForm" class="contact-form">
+      <label for="contactName">Your Name</label>
+      <input id="contactName" name="name" type="text" placeholder="Enter your name" required>
+
+      <label for="contactEmail">Your Email</label>
+      <input id="contactEmail" name="email" type="email" placeholder="Enter your email" required>
+
+      <label for="contactSubject">Subject</label>
+      <input id="contactSubject" name="subject" type="text" placeholder="Subject" required>
+
+      <label for="contactMessage">Your Message</label>
+      <textarea id="contactMessage" name="message" rows="5" placeholder="Write your message..." required></textarea>
+
+      <button class="btn btn-gold" type="submit">Send Message</button>
+      <p id="contactStatus" class="form-message" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <div class="container newsletter-content">
+    <div>
+      <p class="eyebrow">STAY CONNECTED</p>
+      <h2>Join Our <span>Newsletter.</span></h2>
+      <p>Receive restaurant news and menu updates.</p>
+    </div>
+    <form id="newsletterForm">
+      <label class="sr-only" for="newsletterEmail">Email address</label>
+      <input id="newsletterEmail" type="email" placeholder="Enter your email" required>
+      <button class="btn btn-gold" type="submit">Subscribe</button>
+    </form>
+    <p id="newsletterStatus" class="form-message" aria-live="polite"></p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="#home" class="logo footer-logo">BELLA <span>VITA.</span></a>
+      <p>Italian flavours. Beautiful moments. Memorable dining.</p>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <a href="#about">About Us</a>
+      <a href="#menu">Our Menu</a>
+      <a href="#gallery">Gallery</a>
+    </div>
+    <div>
+      <h3>Information</h3>
+      <a href="#reservation">Reservation</a>
+      <a href="#contact">Contact</a>
+      <a href="#home">Back to Home</a>
+    </div>
+    <div>
+      <h3>Follow Us</h3>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a>
+    </div>
+  </div>
+  <div class="copyright">© <span id="currentYear"></span> Bella Vita. Project demonstration website.</div>
+</footer>
+
+<!-- CART DRAWER -->
+<div class="cart-backdrop" id="cartBackdrop"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+  <div class="cart-header">
+    <h2>Your Order</h2>
+    <button id="closeCart" aria-label="Close cart">✕</button>
+  </div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="cart-summary">
+    <p>Subtotal: <strong id="cartSubtotal">Rs. 0</strong></p>
+    <p>Discount: <strong id="cartDiscount">Rs. 0</strong></p>
+    <p class="total">Total: <strong id="cartTotal">Rs. 0</strong></p>
+    <div class="coupon-row">
+      <input id="couponInput" placeholder="Coupon code" aria-label="Coupon code">
+      <button id="applyCoupon">Apply</button>
+    </div>
+    <p class="small-note">Demo coupon: BELLA10</p>
+    <button class="btn btn-gold full-btn" id="checkoutButton">Place Demo Order</button>
+    <p id="checkoutMessage" class="form-message" aria-live="polite"></p>
+  </div>
+</aside>
+
+<!-- IMAGE LIGHTBOX -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button id="closeLightbox" aria-label="Close image">✕</button>
+  <img id="lightboxImage" src="" alt="Expanded food photograph">
+</div>
+
+<button id="backToTop" aria-label="Back to top">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ===================================
+   BELLA VITA - WEBSITE JAVASCRIPT
+=================================== */
+
+const dishes = [
+  {id:1,name:"Bruschetta Classica",category:"Starters",price:850,image:"photo-1572695157366-5e585ab2b69f",description:"Toasted bread, tomato, basil and olive oil."},
+  {id:2,name:"Caprese Salad",category:"Starters",price:1100,image:"photo-1512621776951-a57141f2eefd",description:"Fresh mozzarella, tomatoes and basil."},
+  {id:3,name:"Crispy Arancini",category:"Starters",price:1250,image:"photo-1547592180-85f173990554",description:"Golden Italian rice balls with herbs."},
+  {id:4,name:"Garlic Bread",category:"Starters",price:650,image:"photo-1573140401552-3fab0b24306f",description:"Toasted bread with garlic butter."},
+  {id:5,name:"Stuffed Mushrooms",category:"Starters",price:950,image:"photo-1505576633757-0ac1084af824",description:"Mushrooms with savoury herb filling."},
+  {id:6,name:"Tomato Basil Soup",category:"Starters",price:750,image:"photo-1547592166-23ac45744acd",description:"Smooth tomato soup with fresh basil."},
+  {id:7,name:"Fettuccine Alfredo",category:"Pasta",price:1850,image:"photo-1473093295043-cdd812d0e601",description:"Creamy Alfredo sauce and parmesan."},
+  {id:8,name:"Spaghetti Carbonara",category:"Pasta",price:1950,image:"photo-1551183053-bf91a1d81141",description:"Classic creamy carbonara-inspired pasta."},
+  {id:9,name:"Lasagna Bolognese",category:"Pasta",price:2100,image:"photo-1574894709920-11b28e7367e3",description:"Layered pasta with rich savoury sauce."},
+  {id:10,name:"Penne Arrabbiata",category:"Pasta",price:1650,image:"photo-1555949258-eb67b1ef0ceb",description:"Penne pasta with spicy tomato sauce."},
+  {id:11,name:"Chicken Pesto Pasta",category:"Pasta",price:1950,image:"photo-1556761223-4c4282c73f77",description:"Basil pesto with chicken and pasta."},
+  {id:12,name:"Mushroom Ravioli",category:"Pasta",price:2050,image:"photo-1551183053-bf91a1d81141",description:"Ravioli with delicious mushroom filling."},
+  {id:13,name:"Seafood Linguine",category:"Pasta",price:2450,image:"photo-1473093295043-cdd812d0e601",description:"Linguine with seafood-inspired sauce."},
+  {id:14,name:"Spaghetti Bolognese",category:"Pasta",price:1900,image:"photo-1555949258-eb67b1ef0ceb",description:"Spaghetti with a rich tomato sauce."},
+  {id:15,name:"Margherita Pizza",category:"Pizza",price:1650,image:"photo-1513104890138-7c749659a591",description:"Tomato, mozzarella and fresh basil."},
+  {id:16,name:"Pepperoni Pizza",category:"Pizza",price:1950,image:"photo-1579751626657-72bc17010498",description:"Classic pepperoni and melted cheese."},
+  {id:17,name:"Quattro Formaggi",category:"Pizza",price:2250,image:"photo-1571407970349-bc81e7e96d47",description:"A delicious four-cheese pizza."},
+  {id:18,name:"Truffle Mushroom Pizza",category:"Pizza",price:2400,image:"photo-1579751626657-72bc17010498",description:"Mushrooms with truffle-inspired flavour."},
+  {id:19,name:"BBQ Chicken Pizza",category:"Pizza",price:2100,image:"photo-1565299624946-b28f40a0ae38",description:"Chicken and tangy barbecue sauce."},
+  {id:20,name:"Mediterranean Pizza",category:"Pizza",price:2050,image:"photo-1571407970349-bc81e7e96d47",description:"Mediterranean vegetables and cheese."},
+  {id:21,name:"Spinach Ricotta Pizza",category:"Pizza",price:1950,image:"photo-1579751626657-72bc17010498",description:"Spinach, ricotta and herbs."},
+  {id:22,name:"Chicken Parmesan",category:"Main Course",price:2650,image:"photo-1532550907401-a500c9a57435",description:"Chicken with tomato and parmesan."},
+  {id:23,name:"Grilled Herb Chicken",category:"Main Course",price:2750,image:"photo-1532550907401-a500c9a57435",description:"Grilled chicken with herb butter."},
+  {id:24,name:"Beef Tenderloin Steak",category:"Main Course",price:3950,image:"photo-1546833999-b9f581a1996d",description:"Tender beef with elegant sides."},
+  {id:25,name:"Mushroom Risotto",category:"Main Course",price:2250,image:"photo-1476124369491-e7addf5db371",description:"Creamy rice with mushrooms."},
+  {id:26,name:"Chicken Piccata",category:"Main Course",price:2550,image:"photo-1532550907401-a500c9a57435",description:"Chicken with a lemon-inspired sauce."},
+  {id:27,name:"Seafood Risotto",category:"Main Course",price:3200,image:"photo-1476124369491-e7addf5db371",description:"Creamy risotto with seafood."},
+  {id:28,name:"Grilled Salmon",category:"Main Course",price:3400,image:"photo-1467003909585-2f8a72700288",description:"Grilled salmon with fresh herbs."},
+  {id:29,name:"Classic Tiramisu",category:"Desserts",price:950,image:"photo-1571877227200-a0d98ea607e9",description:"Coffee-flavoured Italian dessert."},
+  {id:30,name:"Panna Cotta",category:"Desserts",price:850,image:"photo-1488477181946-6428a0291777",description:"Silky Italian cream dessert."},
+  {id:31,name:"Chocolate Lava Cake",category:"Desserts",price:1050,image:"photo-1606313564200-e75d5e30476c",description:"Warm chocolate dessert."},
+  {id:32,name:"Italian Cheesecake",category:"Desserts",price:1100,image:"photo-1533134242443-d4fd215305ad",description:"Creamy cheesecake."},
+  {id:33,name:"Vanilla Gelato",category:"Desserts",price:650,image:"photo-1501446529957-6226bd447c46",description:"Classic Italian-style frozen dessert."},
+  {id:34,name:"Cannoli",category:"Desserts",price:850,image:"photo-1488477181946-6428a0291777",description:"Crisp pastry with sweet filling."},
+  {id:35,name:"Fresh Lemonade",category:"Drinks",price:450,image:"photo-1513558161293-cdaf765edfd4",description:"Refreshing freshly prepared lemonade."},
+  {id:36,name:"Strawberry Mocktail",category:"Drinks",price:650,image:"photo-1544145945-f90425340c7e",description:"Refreshing strawberry drink."},
+  {id:37,name:"Peach Iced Tea",category:"Drinks",price:550,image:"photo-1556679343-c7306c1976bc",description:"Chilled peach tea."},
+  {id:38,name:"Italian Soda",category:"Drinks",price:550,image:"photo-1513558161293-cdaf765edfd4",description:"Sparkling flavoured soda."},
+  {id:39,name:"Iced Coffee",category:"Drinks",price:650,image:"photo-1461023058943-07fcbe16d735",description:"Smooth chilled coffee."},
+  {id:40,name:"Cappuccino",category:"Drinks",price:700,image:"photo-1570968915860-54d5c301fa9f",description:"Italian coffee with milk foam."}
+];
+
+const money = value => "Rs. " + value.toLocaleString("en-PK");
+
+let cart = [];
+let activeCategory = "All";
+let couponApplied = false;
+
+const menuGrid = document.getElementById("menuGrid");
+const searchInput = document.getElementById("menuSearch");
+const noResults = document.getElementById("noResults");
+
+function renderMenu() {
+  const search = searchInput.value.trim().toLowerCase();
+
+  const filtered = dishes.filter(dish =>
+    (activeCategory === "All" || dish.category === activeCategory) &&
+    (dish.name.toLowerCase().includes(search) ||
+     dish.description.toLowerCase().includes(search))
+  );
+
+  menuGrid.innerHTML = filtered.map(dish => `
+    <article class="menu-card">
+      <div class="menu-image">
+        <img
+          src="https://images.unsplash.com/${dish.image}?auto=format&fit=crop&w=650&q=80"
+          alt="${dish.name} - Italian ${dish.category.toLowerCase()} dish"
+          loading="lazy">
+        <span class="category-label">${dish.category}</span>
+      </div>
+      <div class="menu-card-content">
+        <h3>${dish.name}</h3>
+        <p>${dish.description}</p>
+        <div class="menu-card-bottom">
+          <strong>${money(dish.price)}</strong>
+          <button class="add-button" data-add="${dish.id}" aria-label="Add ${dish.name} to cart">+</button>
+        </div>
+      </div>
+    </article>
+  `).join("");
+
+  noResults.hidden = filtered.length !== 0;
+}
+
+document.getElementById("filterButtons").addEventListener("click", event => {
+  const button = event.target.closest(".filter-btn");
+  if (!button) return;
+
+  activeCategory = button.dataset.category;
+
+  document.querySelectorAll(".filter-btn").forEach(btn =>
+    btn.classList.toggle("active", btn === button)
+  );
+
+  renderMenu();
+});
+
+searchInput.addEventListener("input", renderMenu);
+
+menuGrid.addEventListener("click", event => {
+  const button = event.target.closest("[data-add]");
+  if (!button) return;
+  addToCart(Number(button.dataset.add));
+});
+
+/* CART FUNCTIONS */
+
+function addToCart(id) {
+  const dish = dishes.find(item => item.id === id);
+  if (!dish) return;
+
+  const existing = cart.find(item => item.id === id);
+  if (existing) existing.quantity++;
+  else cart.push({...dish, quantity:1});
+
+  renderCart();
+  showToast(dish.name + " added to cart!");
+}
+
+function changeQuantity(id, amount) {
+  const item = cart.find(product => product.id === id);
+  if (!item) return;
+
+  item.quantity += amount;
+  if (item.quantity <= 0) {
+    cart = cart.filter(product => product.id !== id);
+  }
+
+  renderCart();
+}
+
+function getSubtotal() {
+  return cart.reduce((total, item) => total + item.price * item.quantity, 0);
+}
+
+function renderCart() {
+  const count = cart.reduce((total,item) => total + item.quantity, 0);
+  const subtotal = getSubtotal();
+  const discount = couponApplied ? Math.round(subtotal * 0.10) : 0;
+
+  document.getElementById("cartCount").textContent = count;
+
+  document.getElementById("cartItems").innerHTML = cart.length
+    ? cart.map(item => `
+      <div class="cart-item">
+        <div>
+          <h4>${item.name}</h4>
+          <p>${money(item.price)} each</p>
+          <div class="quantity-control">
+            <button data-change="${item.id}" data-amount="-1" aria-label="Decrease ${item.name}">−</button>
+            <span>${item.quantity}</span>
+            <button data-change="${item.id}" data-amount="1" aria-label="Increase ${item.name}">+</button>
+          </div>
+        </div>
+        <strong>${money(item.price * item.quantity)}</strong>
+      </div>
+    `).join("")
+    : '<p class="empty-cart">Your cart is empty. Explore our menu!</p>';
+
+  document.getElementById("cartSubtotal").textContent = money(subtotal);
+  document.getElementById("cartDiscount").textContent = money(discount);
+  document.getElementById("cartTotal").textContent = money(subtotal - discount);
+}
+
+document.getElementById("cartItems").addEventListener("click", event => {
+  const button = event.target.closest("[data-change]");
+  if (button) changeQuantity(Number(button.dataset.change), Number(button.dataset.amount));
+});
+
+/* CART DRAWER */
+
+const drawer = document.getElementById("cartDrawer");
+const backdrop = document.getElementById("cartBackdrop");
+
+function openCart() {
+  drawer.classList.add("open");
+  backdrop.classList.add("show");
+  drawer.setAttribute("aria-hidden","false");
+}
+
+function closeCart() {
+  drawer.classList.remove("open");
+  backdrop.classList.remove("show");
+  drawer.setAttribute("aria-hidden","true");
+}
+
+document.getElementById("cartButton").addEventListener("click",openCart);
+document.getElementById("closeCart").addEventListener("click",closeCart);
+backdrop.addEventListener("click",closeCart);
+
+/* COUPON */
+
+document.getElementById("applyCoupon").addEventListener("click",() => {
+  const code = document.getElementById("couponInput").value.trim().toUpperCase();
+
+  if (code === "BELLA10" && getSubtotal() > 0) {
+    couponApplied = true;
+    showToast("10% discount applied!");
+  } else {
+    couponApplied = false;
+    showToast("Invalid coupon or empty cart.");
+  }
+
+  renderCart();
+});
+
+/* DEMO CHECKOUT */
+
+document.getElementById("checkoutButton").addEventListener("click",() => {
+  const message = document.getElementById("checkoutMessage");
+
+  if (!cart.length) {
+    message.textContent = "Please add some dishes first.";
+    return;
+  }
+
+  const order = {
+    reference:"BV-" + Date.now(),
+    items:cart.map(item => ({
+      name:item.name,
+      quantity:item.quantity
+    })),
+    total:getSubtotal() - (couponApplied ? Math.round(getSubtotal() * .10) : 0)
+  };
+
+  message.textContent = "Demo order " + order.reference +
+    " created locally. No payment or restaurant notification was sent.";
+
+  cart = [];
+  couponApplied = false;
+  document.getElementById("couponInput").value = "";
+  renderCart();
+});
+
+/* RESERVATION FORM */
+
+document.getElementById("bookingDate").min =
+  new Date().toLocaleDateString("en-CA");
+
+document.getElementById("reservationForm").addEventListener("submit",event => {
+  event.preventDefault();
+
+  const form = event.currentTarget;
+  if (!form.reportValidity()) return;
+
+  const data = new FormData(form);
+  const message =
+    "Reservation request prepared for " + data.get("name") +
+    " on " + data.get("date") + " at " + data.get("time") +
+    ". This is a demo; the restaurant has not received it.";
+
+  document.getElementById("reservationMessage").textContent = message;
+  form.reset();
+  document.getElementById("bookingDate").min =
+    new Date().toLocaleDateString("en-CA");
+});
+
+/* CONTACT FORM */
+
+document.getElementById("contactForm").addEventListener("submit",event => {
+  event.preventDefault();
+
+  const form = event.currentTarget;
+  if (!form.reportValidity()) return;
+
+  document.getElementById("contactStatus").textContent =
+    "Thank you! Your message has been validated in this demo. It has not been emailed.";
+
+  form.reset();
+});
+
+/* NEWSLETTER */
+
+document.getElementById("newsletterForm").addEventListener("submit",event => {
+  event.preventDefault();
+
+  const email = document.getElementById("newsletterEmail");
+  if (!email.reportValidity()) return;
+
+  document.getElementById("newsletterStatus").textContent =
+    "Thank you for subscribing! Demo subscription only.";
+
+  email.value = "";
+});
+
+/* FAQ ACCORDION */
+
+document.querySelectorAll(".faq-question").forEach(button => {
+  button.addEventListener("click",() => {
+    const item = button.parentElement;
+    const isOpen = item.classList.contains("open");
+
+    document.querySelectorAll(".faq-item").forEach(faq => {
+      faq.classList.remove("open");
+      faq.querySelector(".faq-question span").textContent = "+";
+    });
+
+    if (!isOpen) {
+      item.classList.add("open");
+      button.querySelector("span").textContent = "−";
+    }
+  });
+});
+
+/* MOBILE MENU */
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click",() => {
+  const isOpen = navLinks.classList.toggle("show");
+  menuToggle.setAttribute("aria-expanded",String(isOpen));
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click",() => {
+    navLinks.classList.remove("show");
+    menuToggle.setAttribute("aria-expanded","false");
+  });
+});
+
+/* GALLERY LIGHTBOX */
+
+const lightbox = document.getElementById("lightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+
+document.querySelector(".gallery-grid").addEventListener("click",event => {
+  if (event.target.tagName !== "IMG") return;
+
+  lightboxImage.src = event.target.src;
+  lightboxImage.alt = event.target.alt;
+  lightbox.classList.add("active");
+  lightbox.setAttribute("aria-hidden","false");
+});
+
+function closeLightbox() {
+  lightbox.classList.remove("active");
+  lightbox.setAttribute("aria-hidden","true");
+}
+
+document.getElementById("closeLightbox").addEventListener("click",closeLightbox);
+
+lightbox.addEventListener("click",event => {
+  if (event.target === lightbox) closeLightbox();
+});
+
+document.addEventListener("keydown",event => {
+  if (event.key === "Escape") {
+    closeCart();
+    closeLightbox();
+  }
+});
+
+/* BACK TO TOP */
+
+const topButton = document.getElementById("backToTop");
+
+window.addEventListener("scroll",() => {
+  topButton.classList.toggle("visible",window.scrollY > 450);
+});
+
+topButton.addEventListener("click",() => {
+  window.scrollTo({top:0,behavior:"smooth"});
+});
+
+/* TOAST */
+
+let toastTimer;
+
+function showToast(message) {
+  const toast = document.getElementById("toast");
+  toast.textContent = message;
+  toast.classList.add("show");
+
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove("show"),2500);
+}
+
+/* FOOTER YEAR */
+
+document.getElementById("currentYear").textContent =
+  new Date().getFullYear();
+
+/* INITIALIZE */
+
+renderMenu();
+renderCart();
+
+</script>
+</body>
+</html>
